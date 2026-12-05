@@ -20,7 +20,7 @@ class Page(HTMLParser):
         for key in ('href', 'src'):
             if a.get(key):
                 self.refs.append(a[key])
-        if tag == 'img' and not a.get('alt'):
+        if tag == 'img' and ('alt' not in a or (not a['alt'] and a.get('aria-hidden') != 'true')):
             self.errors.append('image missing alt')
 
 pages = {p: Page(p.read_text(encoding='utf-8')) for p in ROOT.rglob('*.html')}
@@ -44,3 +44,4 @@ assert len([x for x in pages[ROOT/'manual/index.html'].ids if x in {
     'getting-started','vehicles','fuel','maintenance','inventory','parts','connections',
     'history-analytics','sharing','backup','preferences','plans','faq'}]) == 13
 print(f'PASS: {len(pages)} HTML pages, {count} local links/assets, all 13 chapter anchors, image alt text')
+

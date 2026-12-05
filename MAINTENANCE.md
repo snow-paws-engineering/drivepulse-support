@@ -35,3 +35,7 @@
 | 設定・プラン | components/SettingsView.tsx, BillingSection.tsx, utils/billing.ts |
 
 外部の広告表示・Google Play購入/復元・Google Drive実アカウント保存/復元・SNSへの実受け渡しは今回検証しない。本文は確認できたUI操作の説明であり、配信開始や実サービス動作成功の証明ではない。問い合わせ時に個人データ全体の送付を求めない。
+
+## 公式SNSの更新
+
+`social-accounts.json` に表示名・アカウント名・プロフィールURLを登録する。`python render-social.py` でトップ、マニュアル、公式リンク集のマーク付き一覧を再生成する。`python render-social.py --check` と `python check_links.py` で検証し、JSONと生成したHTMLを同じコミットへ含める。SNSリンクは同じタブで開き、SNS用の外部スクリプトは読み込まない。ロゴを追加するときは、各社の公式素材と利用条件を確認する。Instagram・TikTokは利用条件を確認したうえで、承認済み素材を入手するまでテキストリンクを使う。
