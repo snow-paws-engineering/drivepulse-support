@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="DrivePulseの日本語ユーザーマニュアル。車両登録、給油・整備、在庫とパーツの連携、共有、バックアップの操作を説明します。">
+  <meta name="description" content="DrivePulseの日本語ユーザーマニュアル。車両登録、給油・整備、在庫とパーツの連携、共有、バックアップ、プレミアム機能の操作を説明します。">
   <title>日本語ユーザーマニュアル | DrivePulse</title>
   <link rel="canonical" href="https://snow-paws-engineering.github.io/drivepulse-support/manual/">
   <link rel="stylesheet" href="manual.css?v=20261203-1">
@@ -14,9 +14,9 @@
 <header>
   <a href="../">← DrivePulse サポート</a>
   <h1>ユーザーマニュアル</h1>
-  <p>給油から整備、在庫・パーツの管理まで。DrivePulseを使うための日本語ガイドです。</p>
-  <p class="meta">対象：Androidアプリ v1.2.50の機能・画面 ／ 更新日：<time datetime="2026-12-03">2026年12月3日</time> ／ 日本語</p>
-  <p class="notice">配信中の版によって、表示や利用できる機能が異なる場合があります。このページは販売開始・課金開始の案内ではありません。アプリの「設定 → アプリについて」で版を確認してください。</p>
+  <p>給油から整備、在庫・パーツの管理、バックアップまで。DrivePulseを使うための日本語ガイドです。</p>
+  <p class="meta">対象：Androidアプリ v1.2.58（Android 10以降） ／ 更新日：<time datetime="2026-12-19">2026年12月19日</time> ／ 日本語</p>
+  <p class="notice">配信中の版によって、表示や利用できる機能が異なる場合があります。アプリの「設定 → アプリについて」で版を確認してください。正式公開および販売価格はGoogle Playストア・アプリ内の購入画面をご確認ください。</p>
 </header>
 <div class="layout">
 <nav aria-label="目次" id="contents">
@@ -33,8 +33,8 @@
     <li><a href="#sharing">SNS共有</a></li>
     <li><a href="#backup">バックアップ・復元</a></li>
     <li><a href="#preferences">表示設定</a></li>
-    <li><a href="#plans">無料／Pro比較</a></li>
-    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#plans">無料／プレミアム比較・料金</a></li>
+    <li><a href="#faq">FAQ・お問い合わせ</a></li>
   </ol>
 </nav>
 <main id="content">
@@ -45,6 +45,7 @@
     <li>「設定 → 言語・単位」で日本語、通貨、距離単位を確認します。</li>
     <li>画面上部で対象の車両を選び、ホームから給油や整備を記録します。</li>
   </ol>
+  <p>対応環境は Android 10（API 29）以降です。通信できないオフライン環境でも起動して記録の閲覧・入力・JSON復元を行えます。</p>
   <p>画面下の入口は「ホーム」「分析・統計」「履歴」「期日」「在庫・型番」です。記録を追加する前に選択中の車両を確認してください。</p>
   <p>操作に迷ったら各画面の「使い方・ヘルプ」を開きます。「設定 → 使い方・ヘルプ」の「使い方ガイドをもう一度見る」から基本操作のガイドも確認できます。</p>
   <a class="back" href="#contents">目次へ戻る ↑</a>
@@ -78,14 +79,14 @@
   <ol>
     <li>ホームの整備ボタン、または「履歴 → 整備・経費」で「＋」を押し、「整備・経費を記録」を開きます。</li>
     <li>種別カテゴリを1つ以上選びます。複数選択でき、項目名には選んだカテゴリ名が入ります。項目名は手入力で変更でき、「カテゴリ名に戻す」で再び自動入力にできます。</li>
-    <li>日付・ODO・作業方法（「店舗・業者」または「DIY」）を確認します。作業方法は車両ごとの前回保存内容を引き継ぎます。</li>
+    <li>日付（新規作成時は端末の現地日付が初期入力されます）・ODO・作業方法（「店舗・業者」または「DIY」）を確認します。作業方法は車両ごとの前回保存内容を引き継ぎます。</li>
     <li>費用を入力します。店舗では工賃・店舗名も任意で記録できます。DIYの工賃は0円として保存され、費用が空でも0円の記録を作れます。</li>
     <li>在庫を使う場合やパーツを交換する場合は連携内容を指定します。「更新内容を確認」で変更を読み、「この内容で確定」で保存します。</li>
   </ol>
   <p>カテゴリは24種類。一般整備、オイル・タイヤ・バッテリー、エアフィルター、ワイパー、冷却系・電装系などから選べます。「一般整備」を選んだだけでは、パーツ交換や在庫の減算は行いません。</p>
-  <p>「よく使うカテゴリ」は、選択車両の直近1年間の保存済み整備から最大6件を表示します。履歴がない場合は表示しません。表示方式は<a href="#preferences">表示設定</a>で変更できます。</p>
+  <p>「よく使うカテゴリ」は、選択車両の直近1年間の保存済み整備から最大6件を表示します。履歴がない場合は表示しません。グループ別表示の折りたたみ・表示方式は<a href="#preferences">表示設定</a>で変更できます。</p>
   <p>在庫の購入価格は整備費用へ自動加算されません。費用を残したい場合は整備記録にも入力してください。過去の記録や手入力した項目名は、カテゴリを変えても自動で上書きしません。</p>
-  <figure><a href="images/maintenance-categories.png"><img src="images/maintenance-categories.png" width="320" height="720" loading="lazy" alt="整備・経費を記録画面。グループ別表示で基本整備と詳細整備のカテゴリを選択する画面。"></a><figcaption>v1.2.50の実画面（無料相当のWeb検証画面、幅320px）。カテゴリ一覧の一部です。画像を押すと拡大できます。</figcaption></figure>
+  <figure><a href="images/maintenance-categories.png"><img src="images/maintenance-categories.png" width="320" height="720" loading="lazy" alt="整備・経費を記録画面。グループ別表示で基本整備と詳細整備のカテゴリを選択する画面。"></a><figcaption>カテゴリ選択画面の例（Web検証画面、幅320px）。v1.2.51以降ではグループ見出しの折りたたみ・選択件数表示にも対応しています。画像を押すと拡大できます。</figcaption></figure>
   <a class="back" href="#contents">目次へ戻る ↑</a>
 </section>
 <section id="inventory">
@@ -103,7 +104,7 @@
 </section>
 <section id="parts">
   <h2>6. パーツ状態</h2>
-  <p>「在庫・型番 → パーツ状態」で、車両に付いている製品、装着・交換日、使用距離、次回交換目安を確認します。項目を押すと詳細が開きます。「項目を追加」で管理したい項目を増やせます。</p>
+  <p>「在庫・型番 → パーツ状態」で、車両に付いている製品、装着・交換日、使用距離、次回交換目安を確認します。項目を押すと詳細シートが開きます。「項目を追加」で管理したい項目を増やせます。</p>
   <ul>
     <li>装着・交換では在庫から選ぶか、製品情報を直接入力します。在庫を選んだ場合は使用数量を差し引きます。</li>
     <li>「整備記録と連携」で既存記録を選ぶと、日付・ODO・交換目安が連動します。その値の修正は履歴の整備記録から行います。</li>
@@ -146,7 +147,7 @@
     <li>画像の全ページと文章を確認し、共有・保存・コピーを選びます。項目が多いと画像が複数ページになります。</li>
   </ol>
   <p>選んでいない製品は画像・文章に含めません。製品を交換した後は公開する製品を再選択してください。パーツの履歴共有には、その整備時点の内容を使います。</p>
-  <p>ナンバー・VIN・位置情報・メモは共有データに含めません。写真の写り込みや自分で追記した文章は別途確認してください。公開項目を変更すると文章も作り直します。</p>
+  <p>ナンバー・VIN・位置情報・メモは共有データに含めません。金額・単価の表示／非表示も切り替えられます。写真の写り込みや自分で追記した文章は別途確認してください。公開項目を変更すると文章も作り直します。</p>
   <p>今回の共有で選んだ写真は車両の登録写真を変更しません。「この配色を保存」「公開設定を保存」で次回の設定を残せます。無料プランではロゴとストアリンクが必須です。</p>
   <p>SNSによっては画像と文章を同時に渡せない場合があります。その場合は文章のコピーや画像保存を使い、投稿画面で内容を確認してください。</p>
   <a class="back" href="#contents">目次へ戻る ↑</a>
@@ -156,19 +157,20 @@
   <h3>端末からJSONを保存する</h3>
   <p>「設定 → データバックアップ・復元 → データをエクスポート (JSONバックアップ)」で共有・保存します。無料プランでも書き出しとDrivePulse JSONの復元ができます。機種変更や大きな編集の前に、端末外にも控えを保存してください。</p>
   <h3>Google Driveへのバックアップ</h3>
-  <p>プレミアムのAndroidアプリで利用する任意の機能です。「設定 → データバックアップ・復元」の「Google Drive」に操作が表示される場合に、次の手順で設定します。</p>
+  <p>プレミアムのAndroidアプリで利用できる任意の機能です。「設定 → データバックアップ・復元」の「Google Drive」から設定します。</p>
   <ol>
-    <li>「Googleアカウントと連携」を押し、保存先のGoogleアカウントを選んでアクセスを許可します。</li>
-    <li>「変更時に自動バックアップ」をオンにするか、「今すぐバックアップ」を押します。</li>
-    <li>「最終保存」とファイル名を確認します。「保存先フォルダを開く」からファイルも確認できます。</li>
+    <li>「Googleアカウントと連携」を押し、保存先のGoogleアカウントを選んでアクセスを許可します（本アプリが作成したファイルのみを対象とする <code>drive.file</code> 権限を使用します）。</li>
+    <li>自動バックアップがオフのままでも「今すぐバックアップ」で手動保存できます。自動保存を使う場合は、連携後に「変更時に自動バックアップ」をオンにします。</li>
+    <li>「最終保存」とファイル名を確認します。「保存先フォルダを開く」から専用フォルダ（<code>DrivePulse Backups</code>）内のファイルを確認できます。</li>
   </ol>
-  <p>車両・記録・写真・設定を含むJSONを専用フォルダへ保存します。ファイルは暗号化されません。共有範囲に注意してください。通信・省電力設定によって保存が遅れることがあります。「バックアップ待機中」の表示だけでは保存完了ではありません。</p>
+  <p>車両・記録・写真・設定を含むJSONを専用フォルダへ保存します。この端末で新たに作成したGoogle Driveバックアップは手動・自動を合わせて最新10件を保持し、上限を超えた分は古い順にGoogle Driveのゴミ箱へ移動します（従来のバックアップや他端末のバックアップは自動整理の対象外です）。</p>
+  <p>ファイル自体は暗号化されません。共有範囲に注意してください。通信・省電力設定によって保存が遅れることがあります。「バックアップ待機中」の表示だけでは保存完了ではありません。</p>
   <p>アカウントを変える場合は「この端末の連携を解除」して再連携します。解除すると自動保存と待機中の保存が停止しますが、Driveに保存済みのファイルは残ります。</p>
   <h3>JSONから手動で復元する</h3>
   <ol>
     <li>現在のデータをJSONで書き出して保管します。</li>
-    <li>Driveにあるバックアップを使う場合は、対象のJSONを端末で選べる場所に保存します。</li>
-    <li>「DrivePulseからインポート (JSON)」でファイルを選びます。内容と確認メッセージを確認して復元します。</li>
+    <li>Driveにあるバックアップを使う場合は、対象のJSONを端末で選べる場所（ダウンロード等）へ保存します。</li>
+    <li>「DrivePulseからインポート (JSON)」でファイルを選び、確認メッセージを確認して復元します。データの保存処理が完了してから「データの復元に成功しました。」が表示されます。</li>
     <li>車両・給油・整備・在庫・パーツ状態を確認します。</li>
   </ol>
   <p class="notice">復元は現在の端末内データを置き換えます。Google Driveとの自動同期・自動復元ではありません。「すべてのデータを初期化」は車両・記録・予定・在庫を消去しますが、Driveの保存済みファイルは削除しません。</p>
@@ -182,17 +184,24 @@
     <li>「設定 → カラーテーマ (DrivePulseスタイル)」：無料はMidnight。プレミアムはDark、Nordic、British、Lightも選べます。</li>
     <li>「設定 → 整備カテゴリの表示設定」：「一覧表示」「グループ別表示」と「よく使うカテゴリ」のオン／オフを独立して選べます。整備入力画面のカテゴリ見出しの設定アイコンからも変更できます。</li>
   </ul>
-  <p>グループ別表示では見出しを常に表示し、全カテゴリを直接選べます。表示設定を変えても入力中のカテゴリ・項目名・費用・連携内容は保持されます。</p>
-  <figure><a href="images/category-settings.png"><img src="images/category-settings.png" width="320" height="720" loading="lazy" alt="整備入力内の表示設定。よく使うカテゴリのチェックとカテゴリ表示方式のグループ別表示を示す。"></a><figcaption>v1.2.50の実画面（無料相当のWeb検証画面）。整備入力内でも表示方式を選べます。</figcaption></figure>
+  <p>グループ別表示では、各グループ見出しをタップして個別に開閉できるほか、「すべて閉じる」「すべて開く」で一括操作できます。閉じたグループにも選択中の件数が表示され、開閉状態は自動で記憶されます。過去の整備記録の編集やパーツ交換では、該当するグループだけが一時的に展開されます。表示設定を変えても入力中のカテゴリ・項目名・費用・連携内容は保持されます。</p>
+  <figure><a href="images/category-settings.png"><img src="images/category-settings.png" width="320" height="720" loading="lazy" alt="整備入力内の表示設定。よく使うカテゴリのチェックとカテゴリ表示方式のグループ別表示を示す。"></a><figcaption>整備入力内の表示設定（Web検証画面）。一覧表示／グループ別表示と「よく使うカテゴリ」を独立して切り替えられます。</figcaption></figure>
   <a class="back" href="#contents">目次へ戻る ↑</a>
 </section>
 <section id="plans">
-  <h2>12. 無料／Pro比較</h2>
-  <p>アプリ内の有料機能の表記は「プレミアム」です。月額・買い切りで使える機能は同じです。購入可否と価格はアプリのGoogle Play表示で確認してください。</p>
+  <h2>12. 無料／プレミアム比較・料金</h2>
+  <p>アプリ内の有料機能の表記は「プレミアム」です。月額プラン・買い切りプランで利用できる機能は同じです。</p>
+  <h3>料金プラン（日本向け）</h3>
+  <ul>
+    <li><strong>無料プラン</strong>：0円（広告表示あり）</li>
+    <li><strong>月額プレミアム</strong>：月額 100円（毎月自動更新）</li>
+    <li><strong>買い切りプレミアム</strong>：通常 1,000円（1回払い）</li>
+    <li><strong>リリース記念価格（買い切り）</strong>：500円（日本向け正式配信開始から約3か月間の期間限定。※最新の適用価格と条件はアプリ内「設定 → プレミアム」および Google Play の購入画面でご確認ください）</li>
+  </ul>
   <p class="meta">小さい画面では、表を左右にスクロールしてご覧ください。</p>
   <div class="table-wrap" role="region" aria-label="プラン比較表" tabindex="0"><table>
-    <caption>実装されているプラン別機能</caption>
-    <thead><tr><th scope="col">機能</th><th scope="col">無料</th><th scope="col">プレミアム（Pro）</th></tr></thead>
+    <caption>プラン別の利用可能機能</caption>
+    <thead><tr><th scope="col">機能</th><th scope="col">無料</th><th scope="col">プレミアム</th></tr></thead>
     <tbody>
       <tr><th scope="row">車両登録</th><td>2台まで</td><td>上限解除</td></tr>
       <tr><th scope="row">在庫登録</th><td>全車両合計5件まで</td><td>上限解除</td></tr>
@@ -201,43 +210,37 @@
       <tr><th scope="row">テーマ</th><td>Midnight</td><td>5種類</td></tr>
       <tr><th scope="row">JSON書き出し・復元</th><td>利用可</td><td>利用可</td></tr>
       <tr><th scope="row">Drivvo／Auto Log取り込み</th><td>利用不可</td><td>利用可</td></tr>
-      <tr><th scope="row">Google Driveバックアップ</th><td>利用不可</td><td>Androidで利用可</td></tr>
+      <tr><th scope="row">Google Driveバックアップ</th><td>利用不可</td><td>Androidで利用可（最新10件自動整理）</td></tr>
       <tr><th scope="row">SNS画像のロゴ・ストアリンク</th><td>必須</td><td>それぞれ外せる</td></tr>
       <tr><th scope="row">広告</th><td>表示対象</td><td>広告なし</td></tr>
     </tbody>
   </table></div>
-  <p>「設定 → プレミアム」に購入・復元の操作が表示されます。支払い済みなのに反映しないときは、同じGoogle Playアカウントで「購入を復元・再確認」を使います。購入の復元と車両データのJSON復元は別の操作です。</p>
-  <p>月額は自動更新です。契約の確認・解約はGoogle Playで行います。買い切りを購入しても月額は自動解約されず、月額料金も買い切り代金へ充当されません。</p>
-  <p>月額終了時も記録は削除されず、閲覧・編集・書き出しを維持します。無料上限を超える新規追加は制限されます。</p>
+  <h3>購入の復元・プラン切り替え</h3>
+  <p>「設定 → プレミアム」に購入・復元の操作が表示されます。機種変更後や支払い済みなのに反映しないときは、購入時と同じGoogle Playアカウントで<strong>「購入を復元・再確認」</strong>を実行してください。「購入状態の確認待ち」と表示される場合は、通信環境を確認のうえ再確認してください。購入の復元と車両データのJSON復元は別の操作です。</p>
+  <p>月額プランは自動更新です。契約の確認・解約はGoogle Playで行います。月額プランご利用中に買い切りへ切り替える場合は、Google Playで月額の自動更新を停止したうえでアプリに戻り、「購入を復元・再確認」を行ってから買い切りへ進んでください。買い切りを購入しても月額は自動解約されず、月額料金も買い切り代金へ充当されません。</p>
+  <p>月額終了時も記録は削除されず、閲覧・編集・JSON書き出しを維持します。無料上限を超える新規追加のみ制限されます。</p>
+  <p><a href="https://play.google.com/store/apps/details?id=com.drivepulse.app.free">Google Play ストアページ（日本向け配信中）</a></p>
   <a class="back" href="#contents">目次へ戻る ↑</a>
 </section>
 <section id="faq">
-  <h2>13. FAQ</h2>
-  <details><summary>説明と画面が違う・項目が見つからない</summary><p>「設定 → アプリについて」で版を確認してください。このガイドの対象はv1.2.50です。プランとAndroid／ブラウザーの違いで表示が変わる項目もあります。</p></details>
+  <h2>13. FAQ・お問い合わせ</h2>
+  <details><summary>説明と画面が違う・項目が見つからない</summary><p>「設定 → アプリについて」で版を確認してください。このガイドの対象は v1.2.58（Android 10以降）です。プランや端末設定によって表示が変わる項目もあります。</p></details>
+  <details><summary>古いAndroid端末で「Android System WebViewを更新してください」と表示される</summary><p>Android 10以降で古いバージョンの Android System WebView または Chrome が使われている場合、画面表示に必要な機能が不足することがあります。Google Play ストアで「Android System WebView」または「Google Chrome」を最新版へ更新してから、DrivePulseを開き直してください。</p></details>
   <details><summary>燃費が表示されない</summary><p>満タン給油の基準が足りない、今回が満タンでない、記録漏れがある場合は算出できないことがあります。日付・ODO・給油量とチェック項目を確認してください。詳しくは<a href="#fuel">給油・燃費</a>をご覧ください。</p></details>
   <details><summary>カテゴリを選んだのにパーツが変わらない</summary><p>カテゴリと反映先は別です。交換や在庫使用を明示して「更新内容の確認」を確認します。一般整備を選択しただけでは交換扱いになりません。</p></details>
   <details><summary>在庫の購入価格が整備費に入らない</summary><p>自動加算は行いません。費用を記録したい場合は整備の費用欄に入力します。DIYは工賃0円として保存します。</p></details>
   <details><summary>Google Driveに保存できない</summary><p>プレミアムのAndroidアプリであること、通信・Driveの空き容量・アクセス許可を確認します。エラーが出た場合は「再接続」を使います。保存できたかは「最終保存」とDrive内のファイルで確認してください。連携できない間もJSONを手動で書き出せます。</p></details>
-  <details><summary>機種変更で記録を戻したい</summary><p>旧端末でJSONを書き出し、新端末の「DrivePulseからインポート (JSON)」で手動復元します。復元は端末内データを置き換えます。プレミアム購入の復元は、同じGoogle Playアカウントで別途行ってください。</p></details>
+  <details><summary>機種変更で記録を戻したい</summary><p>旧端末でJSONを書き出し、新端末の「DrivePulseからインポート (JSON)」で手動復元します。復元は端末内データを置き換えます。プレミアム購入の復元は、購入時と同じGoogle Playアカウントで「設定 → プレミアム → 購入を復元・再確認」を別途行ってください。</p></details>
   <details><summary>SNSに画像だけ・文章だけしか渡らない</summary><p>共有先アプリの対応によって異なります。文章をコピーし、保存した画像を投稿画面で添付してください。複数ページの画像と公開内容も確認します。</p></details>
   <details><summary>入力中に戻るとどうなるか</summary><p>開いている設定や詳細から先に閉じます。入力画面を閉じる前に、残したい内容は保存してください。未保存の入力は保存済みの記録として残りません。</p></details>
-  <details><summary>問い合わせるには</summary><p><a href="mailto:snow.paws.engineering@gmail.com">サポートメール</a>へ、アプリ版、端末・Android版、操作手順、表示されたエラーをお知らせください。写真・画面を添付する場合はナンバー、VIN、アカウントなどを隠してください。バックアップ全体の送付は不要です。</p></details>
+  <details><summary>問い合わせるには</summary><p><a href="mailto:snow.paws.engineering@gmail.com">snow.paws.engineering@gmail.com</a> へ、アプリ版、端末・Android版、操作手順、表示されたエラーをお知らせください。写真・画面を添付する場合はナンバー、VIN、アカウントなどを隠してください。バックアップ全体の送付は不要です。</p></details>
   <a class="back" href="#contents">目次へ戻る ↑</a>
 </section>
 </main>
 </div>
-<footer><a href="#top">ページ先頭へ ↑</a> · <a href="../">サポートトップ</a> · <a href="../privacy.html">プライバシーポリシー</a> · <a href="../terms.html">利用規約</a> · <a href="../third-party-notices.html">ライセンス</a><p>DrivePulse — Snow Paws Engineering</p>
-<div class="social-footer" role="group" aria-label="公式SNSへのリンク">
-  <p><strong>公式SNS</strong></p>
-<!-- social:footer:start -->
-  <ul>
-    <li><a href="https://x.com/SnowPawsEng">X</a></li>
-    <li><a href="https://www.instagram.com/snowpawsengineering/">Instagram</a></li>
-    <li><a href="https://www.tiktok.com/@snowpawsengineering">TikTok</a></li>
-    <li><a href="../links/">公式リンク集</a></li>
-  </ul>
-<!-- social:footer:end -->
-</div>
+<footer>
+  <a href="#top">ページ先頭へ ↑</a> · <a href="../">サポートトップ</a> · <a href="../privacy.html">プライバシーポリシー</a> · <a href="../terms.html">利用規約</a> · <a href="../third-party-notices.html">ライセンス</a>
+  <p>DrivePulse — Snow Paws Engineering</p>
 </footer>
 </body>
 </html>
